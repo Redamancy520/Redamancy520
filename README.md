@@ -1,16 +1,29 @@
-## Hi there 👋
+<h2>Hey there! I'm Emilia 👋</h2>
 
-<!--
-**Redamancy520/Redamancy520** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h3>👨🏻‍💻 &nbsp;About Me</h3>
 
-Here are some ideas to get you started:
+- 🌱 &nbsp; Exploring new technologies and building software.
+- 💬 &nbsp; Feel free to connect with me!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<h3>🛠 &nbsp;Tech Stack</h3>
+
+![Java](https://img.shields.io/badge/-Java-333333?style=flat&logo=openjdk)
+![C#](https://img.shields.io/badge/-C%23-333333?style=flat&logo=csharp&logoColor=9B4F96)
+![Markdown](https://img.shields.io/badge/-Markdown-333333?style=flat&logo=markdown)
+
+<br/>
+
+<a href="https://github.com/Redamancy520">
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Redamancy520&theme=buefy&show_icons=true" alt="GitHub Stats" />
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Redamancy520&theme=buefy&layout=compact" alt="Top Languages" />
+</a>
+
+<br/>
+
+<h3>🤝 &nbsp;Connect with Me</h3>
+
+<p align="center">
+  <a href="mailto:emilia@bupt.edu.cn">
+    <img alt="Email" src="https://img.shields.io/badge/Email-emilia%40bupt.edu.cn-blue?style=flat-square&logo=gmail">
+  </a>
+</p>
