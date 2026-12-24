@@ -2,8 +2,8 @@
 
 <h3>👨🏻‍💻 &nbsp;About Me</h3>
 
-- 🌱 &nbsp; Exploring new technologies and building software.
-- 💬 &nbsp; Feel free to connect with me!
+- 🌱 &nbsp; I'm a student from BUPT
+- 🍎 &nbsp; Learning algorithm
 
 <h3>🛠 &nbsp;Tech Stack</h3>
 
